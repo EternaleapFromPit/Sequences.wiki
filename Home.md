@@ -1,3 +1,6 @@
+Compiled and ready to run releases could be find there:
+https://github.com/EternaleapFromPit/Sequences/releases
+
 Visual Studio 2022 used to build and test the project.
 It doesn't work inside older versions of Visual Studio as net 6 is used.
 SqlExpress is used to store the data. Please use create script from Database folder.
